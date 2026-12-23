@@ -1,0 +1,5 @@
+torch==2.9.1+cu130
+numpy==1.26.4
+pretty_midi==0.2.10
+mido==1.3.10
+matplotlib>=3.8
